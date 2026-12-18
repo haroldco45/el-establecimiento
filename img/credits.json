@@ -1,9 +1,9 @@
 {
  "hero": {
-  "title": "Postal - Plaza de Bolívar - Capitolio Nacional - Bogota.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Postal_-_Plaza_de_Bol%C3%ADvar_-_Capitolio_Nacional_-_Bogota.jpg",
-  "author": "Librería y Papelería El Mensajero",
-  "license": "Public domain"
+  "title": "Plaza de Bolívar en Bogotá (Colombia).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Bol%C3%ADvar_en_Bogot%C3%A1_(Colombia).jpg",
+  "author": "Javierleiva",
+  "license": "CC BY-SA 4.0"
  },
  "narino": {
   "title": "Casa-narino-1-fachada.jpg",
@@ -16,5 +16,17 @@
   "page": "https://commons.wikimedia.org/wiki/File:Manifestaci%C3%B3n_en_Bogot%C3%A1.jpg",
   "author": "Francocol01",
   "license": "CC BY-SA 4.0"
+ },
+ "capitolio": {
+  "title": "Capitolio Nacional de Colombia Posterior.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Capitolio_Nacional_de_Colombia_Posterior.jpg",
+  "author": "SC National Guard",
+  "license": "Public domain"
+ },
+ "campo": {
+  "title": "Paisaje rural en NS depa.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paisaje_rural_en_NS_depa.jpeg",
+  "author": "EEIM",
+  "license": "CC BY-SA 3.0"
  }
 }
