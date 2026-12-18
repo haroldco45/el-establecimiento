@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¿Qué es el establecimiento? · La realidad de Colombia</title>
+<meta name="description" content="Qué es el establecimiento, cómo funciona y qué dicen los datos sobre el poder en Colombia. App ciudadana de Vibras Positivas HM.">
+<meta name="theme-color" content="#0a1630">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿Qué es el establecimiento? La realidad de Colombia">
+<meta property="og:description" content="Explicado fácil, con datos del DANE, el IGAC, Transparencia por Colombia y la actualidad del Gobierno y el Congreso.">
+<meta property="og:url" content="https://el-establecimiento.netlify.app/">
+<meta property="og:image" content="https://raw.githubusercontent.com/haroldco45/el-establecimiento/main/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/haroldco45/el-establecimiento/main/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070f22;--bg2:#0d1b3d;--card:#122452;--gold:#facc15;--gold2:#fde68a;--txt:#e8edf8;--mut:#9fb0d4;--red:#f87171;--blue:#60a5fa}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;overflow-x:hidden}
+a{color:var(--gold2)}
+.mono{font-family:'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
+header.top{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.6rem 1rem;background:rgba(7,15,34,.86);backdrop-filter:blur(10px);border-bottom:1px solid rgba(250,204,21,.18)}
+.brand{font-family:Anton;font-size:1.05rem;letter-spacing:.04em}
+.brand b{color:var(--gold);font-weight:400}
+.tools{display:flex;gap:.4rem}
+.btn{border:1px solid rgba(250,204,21,.5);background:transparent;color:var(--gold2);padding:.4rem .75rem;border-radius:999px;font:600 .78rem Inter;cursor:pointer}
+.btn.fill{background:var(--gold);color:#111;border-color:var(--gold)}
+/* HERO */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero .ph{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,#1d3a7a,#070f22 70%) center/cover no-repeat;animation:kb 22s ease-in-out infinite alternate}
+.hero .ph.has{background-size:cover}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.22) translate(-2%,-2%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,15,34,.35),rgba(7,15,34,.65) 45%,var(--bg))}
+.hero .in{position:relative;z-index:2;padding:2rem 1.2rem 3rem;max-width:900px}
+.big{font-family:Anton;font-size:clamp(4.5rem,22vw,10rem);line-height:.9;color:var(--gold);text-shadow:0 8px 40px rgba(250,204,21,.25)}
+.hero h1{font-family:Anton;font-weight:400;font-size:clamp(2rem,8vw,3.6rem);line-height:1.02;margin:.6rem 0}
+.hero p{color:#cfd9f1;max-width:640px}
+.ticker{overflow:hidden;white-space:nowrap;border-top:1px solid rgba(250,204,21,.25);border-bottom:1px solid rgba(250,204,21,.25);background:#0b1733}
+.ticker span{display:inline-block;padding:.55rem 0;animation:tk 40s linear infinite;font:500 .8rem 'JetBrains Mono';color:var(--gold2)}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* TABS */
+nav.tabs{position:sticky;top:49px;z-index:25;display:flex;gap:.35rem;overflow-x:auto;padding:.55rem .8rem;background:rgba(7,15,34,.92);backdrop-filter:blur(8px);scrollbar-width:none}
+nav.tabs button{flex:0 0 auto;border:0;background:#13234a;color:var(--mut);padding:.55rem .95rem;border-radius:999px;font:700 .82rem Inter;cursor:pointer;transition:.25s}
+nav.tabs button.on{background:var(--gold);color:#111;transform:scale(1.04)}
+section.tab{display:none;padding:1.4rem 1rem 3rem;max-width:960px;margin:0 auto;animation:fade .5s}
+section.tab.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h2{font-family:Anton;font-weight:400;font-size:clamp(1.9rem,7vw,2.8rem);line-height:1.05;margin:.3rem 0 .8rem}
+h3{font-size:1.08rem;margin:.2rem 0 .4rem}
+.lead{font-size:1.06rem;color:#d6def3}
+.photo{position:relative;border-radius:18px;overflow:hidden;margin:1.2rem 0;min-height:210px;background:#13234a center/cover;display:flex;align-items:flex-end}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(7,15,34,.92))}
+.photo .cap{position:relative;z-index:2;padding:1rem;font-weight:700}
+.photo .cr{position:absolute;top:.4rem;right:.6rem;z-index:2;font-size:.62rem;color:#c8d2ea;background:rgba(0,0,0,.45);padding:.1rem .4rem;border-radius:6px}
+.grid{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:linear-gradient(160deg,#142a5c,#0e1d43);border:1px solid rgba(96,165,250,.18);border-radius:16px;padding:1.05rem;opacity:0;transform:translateY(18px);transition:.6s}
+.card.vis{opacity:1;transform:none}
+.card p{color:#cdd7ef;font-size:.95rem}
+.num{font-family:Anton;font-size:2.8rem;color:var(--gold);line-height:1}
+.src{display:block;margin-top:.55rem;font-size:.72rem;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}
+.chip{background:#13234a;border:1px solid rgba(250,204,21,.3);padding:.35rem .7rem;border-radius:999px;font-size:.82rem;animation:pop .5s both}
+@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+/* Mesa interactiva */
+.mesa{position:relative;margin:1.2rem auto;width:min(420px,92vw);aspect-ratio:1}
+.mesa .tbl{position:absolute;inset:22%;border-radius:50%;background:radial-gradient(circle,#1e3a7a,#0e1d43);border:3px solid var(--gold);display:flex;align-items:center;justify-content:center;text-align:center;font:700 .8rem Inter;padding:1rem;color:var(--gold2)}
+.seat{position:absolute;width:24%;transform:translate(-50%,-50%);text-align:center;font-size:.66rem;font-weight:700;background:#13234a;border:1px solid var(--blue);border-radius:12px;padding:.35rem .2rem;transition:.6s}
+.seat.out{opacity:.25;filter:grayscale(1);border-color:var(--red)}
+.steps{counter-reset:s;display:grid;gap:.7rem;margin:1rem 0}
+.step{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:.7rem;align-items:start;background:#0f1f47;border-radius:14px;padding:.8rem}
+.step::before{content:counter(s);font-family:Anton;font-size:1.6rem;color:var(--gold);text-align:center}
+/* timeline */
+.tl{border-left:3px solid rgba(250,204,21,.45);margin:1rem 0 1rem .4rem;padding-left:1.1rem}
+.tl .it{position:relative;margin-bottom:1.1rem;opacity:0;transform:translateX(-12px);transition:.6s}
+.tl .it.vis{opacity:1;transform:none}
+.tl .it::before{content:"";position:absolute;left:-1.62rem;top:.35rem;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(250,204,21,.2)}
+.tl .d{font:500 .72rem 'JetBrains Mono';color:var(--gold)}
+.vs{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.vs .col{border-radius:16px;padding:1.1rem;background:#10204a}
+.vs .a{border-top:4px solid var(--gold)}.vs .b{border-top:4px solid var(--blue)}
+.vs ul{padding-left:1.1rem;margin-top:.5rem}.vs li{margin:.35rem 0;color:#d2dbf1}
+.q{background:#0f1f47;border-left:4px solid var(--gold);padding:.8rem 1rem;border-radius:0 12px 12px 0;margin:.6rem 0}
+.news{display:grid;gap:.7rem}
+.nw{display:block;text-decoration:none;color:var(--txt);background:#10204a;border-radius:14px;padding:.85rem;border:1px solid transparent;transition:.25s}
+.nw:hover{border-color:var(--gold)}
+.nw small{color:var(--mut)}
+.nw.new{border-color:rgba(250,204,21,.6)}
+.badge{display:inline-block;background:var(--gold);color:#111;font:800 .62rem Inter;padding:.1rem .45rem;border-radius:6px;margin-right:.3rem}
+.filters{display:flex;gap:.4rem;flex-wrap:wrap;margin:.6rem 0}
+.filters button{border:1px solid #2a4384;background:#0e1d43;color:var(--mut);border-radius:999px;padding:.35rem .7rem;font:600 .75rem Inter;cursor:pointer}
+.filters button.on{background:var(--blue);color:#06122e;border-color:var(--blue)}
+.hoy{background:linear-gradient(120deg,#facc15,#f59e0b);color:#111;border-radius:16px;padding:1rem;margin:1rem 0}
+.hoy b{font-family:Anton;font-weight:400;font-size:1.4rem}
+.srcs li{margin:.45rem 0;font-size:.9rem}
+footer{padding:2rem 1rem 3rem;text-align:center;color:var(--mut);font-size:.82rem;border-top:1px solid #1b2c58}
+.share{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin:1rem 0}
+.note{font-size:.8rem;color:var(--mut);margin-top:.8rem}
+.toast{position:fixed;left:50%;bottom:1.2rem;transform:translate(-50%,150%);background:var(--gold);color:#111;padding:.6rem 1rem;border-radius:999px;font-weight:700;transition:.35s;z-index:50}
+.toast.on{transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">EL <b>ESTABLECIMIENTO</b></div>
+  <div class="tools">
+    <button class="btn" id="btnRef" data-t="refresh">Actualizar</button>
+    <button class="btn fill" id="btnLang">EN</button>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="ph" id="heroPh"></div>
+  <div class="in">
+    <div class="mono" data-t="kicker">Análisis · Colombia · Explicado</div>
+    <div class="big">90%</div>
+    <h1 data-t="heroT">de lo que pasa en Colombia se entiende mejor si sabes qué es el establecimiento</h1>
+    <p data-t="heroP">Qué es, quiénes lo forman, cómo funciona y qué dicen los datos. Con las dos miradas, para que usted saque sus propias conclusiones.</p>
+  </div>
+</div>
+<div class="ticker"><span id="tick"></span></div>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="que" class="on" data-t="t1">1 · ¿Qué es?</button>
+  <button data-tab="real" data-t="t2">2 · La realidad de Colombia</button>
+  <button data-tab="miradas" data-t="t3">3 · Las dos miradas</button>
+  <button data-tab="hoy" data-t="t4">Hoy</button>
+  <button data-tab="fuentes" data-t="t5">Fuentes</button>
+</nav>
+
+<main>
+<!-- 1 QUÉ ES -->
+<section class="tab on" id="que">
+  <div class="mono" data-t="s1k">Casilla 1</div>
+  <h2 data-t="s1h">¿Qué es el establecimiento?</h2>
+  <p class="lead" data-t="s1p">Es el conjunto de grupos que han acumulado poder político, económico e institucional durante décadas y que conservan su influencia sin importar quién gane la Presidencia. No es una oficina ni un partido: es una red de posiciones desde las que se abren o se cierran puertas.</p>
+
+  <div class="photo" data-img="capitolio"><div class="cap" data-t="ph1">Capitolio Nacional, Bogotá: aquí se negocian las leyes y los apoyos políticos</div></div>
+
+  <h3 data-t="s1q">¿Quiénes suelen señalarse como parte de él?</h3>
+  <div class="chips" id="chips"></div>
+  <p class="note" data-t="s1n">Ojo: no toda persona de estos sectores es "el establecimiento". Lo que cuenta es la posición que ocupa dentro de la estructura de poder y su capacidad de condicionar decisiones.</p>
+
+  <h3 style="margin-top:1.4rem" data-t="s1m">La mesa: tóquela y vea qué pasa</h3>
+  <p data-t="s1mp">Imagine una mesa donde por años se sientan los mismos a decidir quién recibe respaldo, contratos y cargos. Pulse "Cambiar las reglas" para ver quiénes pierden su silla.</p>
+  <div class="mesa" id="mesa"><div class="tbl" id="tblTxt">Puestos · Contratos · Respaldo político</div></div>
+  <div style="text-align:center"><button class="btn fill" id="btnMesa" data-t="mesaBtn">Cambiar las reglas</button></div>
+
+  <h3 style="margin-top:1.6rem" data-t="s1c">Cómo funciona, paso a paso</h3>
+  <div class="steps" id="steps"></div>
+
+  <div class="photo" data-img="narino"><div class="cap" data-t="ph2">Casa de Nariño: ganar la Presidencia no es lo mismo que gobernar</div></div>
+
+  <h3 data-t="s1w">Una palabra que usan todos</h3>
+  <p data-t="s1wp">El término no es de un solo bando. Gustavo Petro llegó en 2022 presentándose como ruptura con el establecimiento tradicional, y hoy seguidores del presidente Abelardo de la Espriella usan la misma palabra para explicar la resistencia a su gobierno. Por eso vale la pena mirar los datos, no solo el discurso.</p>
+</section>
+
+<!-- 2 REALIDAD -->
+<section class="tab" id="real">
+  <div class="mono" data-t="s2k">Casilla 2</div>
+  <h2 data-t="s2h">La realidad de Colombia en cifras</h2>
+  <p class="lead" data-t="s2p">Lo que dicen estudios y entidades oficiales sobre la concentración del poder, la tierra, los contratos y la corrupción.</p>
+  <div class="grid" id="stats"></div>
+
+  <div class="photo" data-img="campo"><div class="cap" data-t="ph3">El campo: donde la concentración de la tierra se ve más clara</div></div>
+
+  <h2 style="font-size:2rem" data-t="s2t">El momento actual (2026)</h2>
+  <p data-t="s2tp">Cómo se está jugando hoy la pelea entre el Gobierno, el Congreso y los grupos de poder.</p>
+  <div class="tl" id="tl"></div>
+
+  <div class="photo" data-img="plaza"><div class="cap" data-t="ph4">Plaza de Bolívar: escenario de marchas a favor y en contra</div></div>
+</section>
+
+<!-- 3 MIRADAS -->
+<section class="tab" id="miradas">
+  <div class="mono" data-t="s3k">Para pensar</div>
+  <h2 data-t="s3h">Las dos miradas</h2>
+  <p class="lead" data-t="s3p">El mismo hecho se lee distinto según el lado. Aquí están los argumentos de cada uno, para que usted compare.</p>
+  <div class="vs" id="vs"></div>
+  <h3 style="margin-top:1.5rem" data-t="s3q">Preguntas para no tragar entero</h3>
+  <div id="qs"></div>
+  <h3 style="margin-top:1.5rem" data-t="s3v">Cómo vigilar usted mismo</h3>
+  <div class="grid" id="tools"></div>
+</section>
+
+<!-- HOY -->
+<section class="tab" id="hoy">
+  <div class="mono" data-t="s4k">Actualizado por robot cada 30 minutos</div>
+  <h2 data-t="s4h">Hoy</h2>
+  <div class="hoy"><b id="hoyFecha"></b><div id="hoyRes"></div></div>
+  <div class="filters" id="filters"></div>
+  <div class="news" id="news"></div>
+</section>
+
+<!-- FUENTES -->
+<section class="tab" id="fuentes">
+  <h2 data-t="s5h">Fuentes</h2>
+  <p data-t="s5p">Todas las cifras vienen de estas fuentes. Haga clic para verificarlas.</p>
+  <ul class="srcs" id="srcs"></ul>
+  <h3 style="margin-top:1.2rem" data-t="s5f">Fotos</h3>
+  <ul class="srcs" id="credits"></ul>
+  <p class="note" data-t="s5n">Inspirada en un video de @chechosangui sobre el establecimiento. Esta app presenta los datos y las posiciones de distintos sectores; no habla en nombre de ningún partido.</p>
+</section>
+</main>
+
+<footer>
+  <div class="share">
+    <button class="btn fill" id="btnShare" data-t="share">Compartir</button>
+    <a class="btn" id="btnWa" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <div>Vibras Positivas HM · Caucasia, Antioquia · 311 770 0431</div>
+  <div id="upd" style="margin-top:.4rem"></div>
+</footer>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
