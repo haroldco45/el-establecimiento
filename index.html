@@ -103,8 +103,31 @@ h3{font-size:1.08rem;margin:.2rem 0 .4rem}
 footer{padding:2rem 1rem 3rem;text-align:center;color:var(--mut);font-size:.82rem;border-top:1px solid #1b2c58}
 .share{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin:1rem 0}
 .note{font-size:.8rem;color:var(--mut);margin-top:.8rem}
-.toast{position:fixed;left:50%;bottom:1.2rem;transform:translate(-50%,150%);background:var(--gold);color:#111;padding:.6rem 1rem;border-radius:999px;font-weight:700;transition:.35s;z-index:50}
-.toast.on{transform:translate(-50%,0)}
+/* LOCUTOR */
+#locutor{position:fixed;left:.8rem;bottom:.9rem;z-index:40;display:flex;align-items:flex-end;gap:.55rem;max-width:calc(100vw - 1.6rem);pointer-events:none}
+#locutor>*{pointer-events:auto}
+#locFace{flex:0 0 auto;width:74px;height:74px;border-radius:50%;cursor:pointer;border:3px solid var(--gold);background:radial-gradient(circle at 50% 40%,#1e3a7a,#0a1630) center/cover;box-shadow:0 8px 26px rgba(0,0,0,.55),0 0 0 0 rgba(250,204,21,.6);position:relative;animation:bob 3.2s ease-in-out infinite}
+#locFace .bars{position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);display:flex;gap:3px;align-items:flex-end;height:22px;padding:3px 7px;border-radius:999px;background:var(--gold)}
+#locFace .bars i{display:block;width:4px;height:5px;background:#0a1630;border-radius:2px}
+#locutor.talking #locFace{animation:talk .9s ease-in-out infinite}
+#locutor.talking #locFace .bars i{animation:eq .55s ease-in-out infinite alternate}
+#locFace .bars i:nth-child(2){animation-delay:.15s!important}#locFace .bars i:nth-child(3){animation-delay:.3s!important}#locFace .bars i:nth-child(4){animation-delay:.08s!important}
+@keyframes eq{from{height:4px}to{height:15px}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes talk{0%{box-shadow:0 8px 26px rgba(0,0,0,.55),0 0 0 0 rgba(250,204,21,.55)}100%{box-shadow:0 8px 26px rgba(0,0,0,.55),0 0 0 16px rgba(250,204,21,0)}}
+#locPanel{background:rgba(10,22,48,.96);border:1px solid rgba(250,204,21,.45);border-radius:18px;padding:.5rem .6rem;backdrop-filter:blur(8px);box-shadow:0 10px 30px rgba(0,0,0,.5);max-width:300px}
+#locName{font:800 .66rem Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+#locSub{display:none;font-size:.82rem;line-height:1.35;color:#e8edf8;margin:.3rem 0 .4rem;max-height:4.2em;overflow:hidden}
+#locutor.open #locSub{display:block}
+#locBtns{display:flex;gap:.3rem;margin-top:.25rem}
+#locBtns button{border:0;border-radius:999px;padding:.35rem .7rem;font:700 .75rem Inter;cursor:pointer;background:#1b2f63;color:#e8edf8}
+#locBtns #locPlay{background:var(--gold);color:#111}
+#locStop,#locNext{display:none}
+#locutor.open #locStop,#locutor.open #locNext{display:inline-block}
+.loc-on{outline:3px solid var(--gold)!important;outline-offset:4px;border-radius:12px;background-color:rgba(250,204,21,.07)!important;transition:outline .2s}
+footer{padding-bottom:7.5rem}
+.toast{position:fixed;left:50%;bottom:7rem;transform:translate(-50%,40px);opacity:0;visibility:hidden;background:var(--gold);color:#111;padding:.6rem 1rem;border-radius:999px;font-weight:700;transition:.35s;z-index:50}
+.toast.on{transform:translate(-50%,0);opacity:1;visibility:visible}
 </style>
 </head>
 <body>
@@ -218,7 +241,16 @@ footer{padding:2rem 1rem 3rem;text-align:center;color:var(--mut);font-size:.82re
   <div>Vibras Positivas HM · Caucasia, Antioquia · 311 770 0431</div>
   <div id="upd" style="margin-top:.4rem"></div>
 </footer>
+<div id="locutor" aria-live="polite">
+  <div id="locFace" role="button" aria-label="Locutor"><span class="bars"><i></i><i></i><i></i><i></i></span></div>
+  <div id="locPanel">
+    <div id="locName">Locutor</div>
+    <div id="locSub"></div>
+    <div id="locBtns"><button id="locPlay">Escuchar</button><button id="locNext">Siguiente</button><button id="locStop">Detener</button></div>
+  </div>
+</div>
 <div class="toast" id="toast"></div>
 <script src="app.js"></script>
+<script src="locutor.js"></script>
 </body>
 </html>
