@@ -25,7 +25,7 @@ const COLOMBIA = ['colombia', 'rescate economico', 'rescate fiscal', 'reforma tr
 // Fuera del tema o de otro país
 const FUERA = ['mexico', 'sheinbaum', 'edomex', 'nahle', 'argentina', 'milei', 'sturzenegger', 'en espana', 'de espana', 'psoe', 'pedro sanchez', 'peru', 'chile', 'ecuador', 'venezuela', 'maduro', 'cuba', 'nicaragua', 'trump', 'estados unidos', 'brasil', 'lula',
   'futbol', 'seleccion colombia', 'gol ', 'reality', 'farandula', 'horoscopo', 'receta', 'turistic', 'clima', 'lluvias', 'accidente', 'capturado por hurto', 'camaleon', 'moda', 'lujo', 'alcaldia de ibague 2027', 'precandidatura', 'candidatura a la alcaldia', 'lotería', 'loteria', 'chance', 'resultados',
-  'pegasus', 'espia', 'drones', 'ataque con', 'escudo de las americas', 'congreso nacional', '2027 y 2030', 'titulos falsos', 'se durmio', 'otoniel', 'clan del golfo', 'colombia mayor', 'apagon'];
+  'pegasus', 'espia', 'drones', 'ataque con', 'escudo de las americas', 'congreso nacional', '2027 y 2030', 'titulos falsos', 'se durmio', 'otoniel', 'clan del golfo', 'colombia mayor', 'apagon', 'ee.uu', 'eeuu', 'democrata', 'republicano', 'filtran', 'curiosa', 'abrazos', 'video viral', 'se viraliza', 'polemica escena'];
 const FUENTES_FUERA = ['facebook', 'youtube', 'tiktok', 'instagram', 'x.com', 'forbes mexico', 'tv azteca', 'agencia nova', 'modaes', 'center for biological', 'seunonoticias', 'tenemos noticias', 'heraldo usa', 'periodico el orbe'];
 
 function clasificar(titulo, fuente) {
