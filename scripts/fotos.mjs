@@ -2,10 +2,10 @@
 import fs from 'node:fs';
 const UA = {'User-Agent':'VibrasPositivasHM-app/1.0 (https://el-establecimiento.netlify.app)'};
 const WANT = {
-  hero: ['Capitolio Nacional Bogotá Plaza de Bolívar', 'Plaza de Bolívar Bogotá'],
-  capitolio: ['Capitolio Nacional de Colombia', 'Capitolio Nacional Bogotá fachada'],
+  hero: ['Plaza de Bolívar Bogotá Capitolio', 'Plaza de Bolivar Bogota', 'Bogotá Plaza de Bolívar panorámica'],
+  capitolio: ['Capitolio Nacional Colombia', 'Capitolio Nacional', 'Congreso de Colombia Capitolio'],
   narino: ['Casa de Nariño Bogotá', 'Palacio de Nariño'],
-  campo: ['Colombia campesino finca', 'Colombian farmer coffee', 'Colombia countryside cattle'],
+  campo: ['Colombia campesino', 'Valle de Cocora', 'Colombia paisaje rural', 'Eje Cafetero paisaje', 'Antioquia paisaje rural'],
   plaza: ['Plaza de Bolívar Bogotá protesta', 'manifestación Bogotá', 'Plaza de Bolívar Bogotá']
 };
 fs.mkdirSync('img', {recursive:true});
@@ -21,7 +21,8 @@ for (const [key, queries] of Object.entries(WANT)) {
       const j = await (await fetch(u,{headers:UA})).json();
       const pages = Object.values(j.query?.pages||{}).sort((a,b)=>a.index-b.index);
       for (const p of pages) {
-        const ii = p.imageinfo?.[0]; if (!ii || ii.mime !== 'image/jpeg' || ii.width < ii.height * 1.2 || ii.width < 1000) continue;
+        const ii = p.imageinfo?.[0]; if (/postal|postcard|mapa|map|plano|dibujo|grabado/i.test(p.title)) continue;
+        if (!ii || ii.mime !== 'image/jpeg' || ii.width < ii.height * 1.2 || ii.width < 1000) continue;
         const r = await fetch(ii.thumburl, {headers:UA}); if (!r.ok) continue;
         fs.writeFileSync(`img/${key}.jpg`, Buffer.from(await r.arrayBuffer()));
         const m = ii.extmetadata || {};

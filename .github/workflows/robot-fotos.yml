@@ -23,8 +23,8 @@ jobs:
             sudo apt-get install -y -qq imagemagick >/dev/null || true
             convert img/hero.jpg -resize 1200x630^ -gravity center -extent 1200x630 \
               -fill 'rgba(7,15,34,0.55)' -draw 'rectangle 0,380 1200,630' \
-              -fill '#facc15' -pointsize 96 -font DejaVu-Sans-Bold -annotate +50+500 'EL ESTABLECIMIENTO' \
-              -fill white -pointsize 40 -font DejaVu-Sans -annotate +54+575 'Qué es y la realidad de Colombia' img/og.jpg || cp img/hero.jpg img/og.jpg
+              -fill '#facc15' -pointsize 96 -font /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf -annotate +50+500 'EL ESTABLECIMIENTO' \
+              -fill white -pointsize 40 -font /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf -annotate +54+575 'Qué es y la realidad de Colombia' img/og.jpg || cp img/hero.jpg img/og.jpg
           fi
       - name: Guardar
         run: |
