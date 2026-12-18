@@ -1,6 +1,6 @@
 {
  "hero": {
-  "title": "Plaza de Bol\u00edvar en Bogot\u00e1 (Colombia).jpg",
+  "title": "Plaza de Bolívar en Bogotá (Colombia).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Bol%C3%ADvar_en_Bogot%C3%A1_(Colombia).jpg",
   "author": "Javierleiva",
   "license": "CC BY-SA 4.0"
@@ -12,7 +12,7 @@
   "license": "CC BY-SA 4.0"
  },
  "plaza": {
-  "title": "Manifestaci\u00f3n en Bogot\u00e1.jpg",
+  "title": "Manifestación en Bogotá.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Manifestaci%C3%B3n_en_Bogot%C3%A1.jpg",
   "author": "Francocol01",
   "license": "CC BY-SA 4.0"
@@ -28,5 +28,11 @@
   "page": "https://commons.wikimedia.org/wiki/File:Paisaje_rural_en_NS_depa.jpeg",
   "author": "EEIM",
   "license": "CC BY-SA 3.0"
+ },
+ "locutor": {
+  "title": "Vintage Radio Microphone, Attach the Mike to Your Radio to Broadcast Your Voice or Music, Empire Radio & Television, Brooklyn, N.Y. (9758989506).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vintage_Radio_Microphone,_Attach_the_Mike_to_Your_Radio_to_Broadcast_Your_Voice_or_Music,_Empire_Radio_%26_Television,_Brooklyn,_N.Y._(9758989506).jpg",
+  "author": "Joe Haupt from USA",
+  "license": "CC BY-SA 2.0"
  }
 }
