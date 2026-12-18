@@ -6,7 +6,7 @@ const WANT = {
   capitolio: ['Capitolio Nacional Colombia', 'Capitolio Nacional', 'Congreso de Colombia Capitolio'],
   narino: ['Casa de Nariño Bogotá', 'Palacio de Nariño'],
   campo: ['Colombia campesino', 'Valle de Cocora', 'Colombia paisaje rural', 'Eje Cafetero paisaje', 'Antioquia paisaje rural'],
-  locutor: ['locutor de radio micrófono', 'radio announcer microphone studio', 'radio presenter microphone', 'periodista radio Colombia'],
+  locutor: ['vintage microphone', 'radio microphone', 'micrófono antiguo', 'broadcast microphone'],
   plaza: ['Plaza de Bolívar Bogotá protesta', 'manifestación Bogotá', 'Plaza de Bolívar Bogotá']
 };
 fs.mkdirSync('img', {recursive:true});

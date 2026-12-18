@@ -1,6 +1,6 @@
 {
  "hero": {
-  "title": "Plaza de Bolívar en Bogotá (Colombia).jpg",
+  "title": "Plaza de Bol\u00edvar en Bogot\u00e1 (Colombia).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Bol%C3%ADvar_en_Bogot%C3%A1_(Colombia).jpg",
   "author": "Javierleiva",
   "license": "CC BY-SA 4.0"
@@ -12,7 +12,7 @@
   "license": "CC BY-SA 4.0"
  },
  "plaza": {
-  "title": "Manifestación en Bogotá.jpg",
+  "title": "Manifestaci\u00f3n en Bogot\u00e1.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Manifestaci%C3%B3n_en_Bogot%C3%A1.jpg",
   "author": "Francocol01",
   "license": "CC BY-SA 4.0"
@@ -28,11 +28,5 @@
   "page": "https://commons.wikimedia.org/wiki/File:Paisaje_rural_en_NS_depa.jpeg",
   "author": "EEIM",
   "license": "CC BY-SA 3.0"
- },
- "locutor": {
-  "title": "Mauricio Lomonte.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Mauricio_Lomonte.jpg",
-  "author": "Tomas Fernando Camargo",
-  "license": "CC BY-SA 4.0"
  }
 }
